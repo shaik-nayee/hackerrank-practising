@@ -41,7 +41,7 @@ The function must return a Boolean value (True/False).  Output is handled by the
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-26T18:18:57.333Z  
+**Submitted:** 2026-12-26T18:20:23.643Z  
 
 ```py
 def is_leap(year):
